@@ -1,4 +1,5 @@
 # Petryn: Intelligent Pet Management Ecosystem
+![Uploading 5464e25e-bf89-4169-b2aa-1517c91c961f (1).png…]()
 
 ## Overview
 Petryn is a comprehensive, end-to-end digital platform engineered for the holistic management, care, and tracking of pets. The system empowers pet owners to centralize animal data, monitor health, nutrition, activity, and hygiene, and manage daily care routines with high precision. 
